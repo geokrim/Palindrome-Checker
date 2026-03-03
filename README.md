@@ -8,7 +8,7 @@ A clean, modular, and robust web-based tool to check if a word or sentence is a 
 - **Modular Architecture:** Built with independent, reusable JavaScript functions.
 
 ## Technical Details
-- **Frontend:** HTML5, CSS3, and Vanilla JavaScript.
+- **Frontend:** HTML5, CSS3, and JavaScript.
 - **Principles:** Functional programming, DOM manipulation, and Regex-based string normalization.
 - **Logic:** Compares a "cleaned" version of the input against its reversed counterpart.
 
