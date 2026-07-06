@@ -1,16 +1,24 @@
 # Palindrome Checker
-A clean, modular, and robust web-based tool to check if a word or sentence is a palindrome. This project handles complex edge cases like case-insensitivity, punctuation, and empty or space-only inputs.
 
-## Features
-- **Clean Logic:** Strips non-alphanumeric characters using Regex.
-- **Case Insensitive:** Automatically converts all text to lowercase for accurate comparison.
-- **Robust Validation:** Handles empty inputs and strings containing only whitespace.
-- **Modular Architecture:** Built with independent, reusable JavaScript functions.
+A small web app that checks whether a word or phrase reads the same forwards and backwards. Built as a practice project to work with DOM handling, regular expressions, and string logic in plain JavaScript.
 
-## Technical Details
-- **Frontend:** HTML5, CSS3, and JavaScript.
-- **Principles:** Functional programming, DOM manipulation, and Regex-based string normalization.
-- **Logic:** Compares a "cleaned" version of the input against its reversed counterpart.
+## What it does
 
-## Usage
-By entering a word or phrase into the input box and clicking "Check", the app will instantly tell you if your input is a palindrome or if you need to provide a valid string.
+- Takes text from an input field and checks it when you press the button
+- Strips punctuation and spaces with a regular expression, and ignores capitalization
+- Handles edge cases like empty input or text that is only whitespace
+- Compares the cleaned text against its reverse and shows the result
+
+## Built with
+
+- HTML, CSS, and JavaScript (no libraries)
+
+## Running it
+
+Open `index.html` in any browser. There is no build step and there are no dependencies.
+
+## Files
+
+- `index.html` — page markup
+- `script.js` — the palindrome-checking logic
+- `style.css` — styling
